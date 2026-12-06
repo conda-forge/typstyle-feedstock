@@ -1,5 +1,5 @@
 context:
-  version: "0.15.3"
+  version: "0.15.4"
 
 package:
   name: typstyle
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/typstyle-rs/typstyle/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 8ce0c4a86c2478a6f0d840952f5076d7ef242b76e944096c60be98b604269dc6
+  sha256: 80a5e7f1042bdd6fd4c4979c34ade7ce547a6b25dbd97273291358b91f0d9b55
 
 build:
   number: 0
